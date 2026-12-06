@@ -161,7 +161,7 @@ function initFaqAccordion() {
  * 5. Download Button Feedback & Action
  */
 function initDownloadButtons() {
-  const downloadLinks = document.querySelectorAll('a[href*="drive.google.com"]');
+  const downloadLinks = document.querySelectorAll('a[href*="play.google.com"]');
 
   downloadLinks.forEach(link => {
     link.addEventListener('click', () => {
